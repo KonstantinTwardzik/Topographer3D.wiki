@@ -3,3 +3,5 @@
 Topographer3D is a lightweighted Terrain-Generation Application. It's currently in development and not ready for proper usage. This wiki was established to provide additional information to the project and help you to start creating your own Terrains.
 
 ![The Main Window - Version 0.91](https://i.imgur.com/8R8vACL.png)
+
+To learn how to use Topographer3D see: 
