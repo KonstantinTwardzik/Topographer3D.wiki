@@ -33,5 +33,5 @@ and the preview height (will not affect the resulting height-map): **Terrain->De
 * Generate All    (Alt+A)
 * Resolution 256  (Ctrl+1)
 * Resolution 512  (Ctrl+2)
-* Resolution 1024 (Ctrl+3)
-* Resolution 2048 (Ctrl+4)
+* Resolution 1024 (Ctrl+3) (Experimental)
+* Resolution 2048 (Ctrl+4) (Experimental)
