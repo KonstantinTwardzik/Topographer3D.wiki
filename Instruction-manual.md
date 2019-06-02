@@ -7,4 +7,4 @@ On the right side you will see your Terrain Settings Menu.
 
 Here you can set all parameters that describe your Terrain and make it Unique. You always will start with applying a **Noise**, since it's the foundation of all Terrains. To change the parameters simply unfold the e.g OpenSimplexNoise tab. You will get all parameters as sliders you can simply adjust. To apply the noise hit the Noise button underneath the settings. If you like the basic shape, the noise gives you, you can do the same procedure with the **Erosion**. At the end just select a gradient in the Map Colors tab and **Colorize** your Terrain.
 
-If you like the result you got, you can export the Height and the Albedo as a PNG file through: File->ExportMaps.
+If you like the result you got, you can export the height-map and the albedo-map as a PNG file through: **File->ExportMaps**
