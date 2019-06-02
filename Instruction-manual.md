@@ -3,4 +3,6 @@
 If you start the application u will see the main window, displayed in the home section.
 On the right side you will see your Terrain Settings Menu.
 
-[Terrain Settings Menu](https://i.imgur.com/8jVO3rP.png) 
+![Terrain Settings Menu](https://i.imgur.com/8jVO3rP.png) 
+
+Here you can set all parameters that describe your Terrain and make it Unique. U always start with applying a Noise, since it's the foundation of all Terrains. To change the parameters simply unfold the e.g OpenSimplexNoise tab. You will get all parameters as sliders you can simply adjust. To apply the noise hit the Noise button underneath the settings. If you like the basic shape, the noise gives you, you can do the same procedure with the Erosion. At the end just 
