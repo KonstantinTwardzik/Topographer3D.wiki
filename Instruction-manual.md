@@ -17,9 +17,9 @@ If you like the terrain you got so far, you can finalize it by selecting a gradi
 ## Export Maps
 If you like the result you got, you can export the height-map and the albedo-map as a PNG file through: **File->ExportMaps**
 
+## Additional Settings
 ![Main Menu](https://i.imgur.com/gs3QSpD.png)
 
-## Additional Settings
 In the main menu u can additionally change the resolution of the Terrain: **Terrain->Detail Resolution->Resolution Size**
 and the preview height (will not affect the resulting height-map): **Terrain->Detail Resolution->Height**
 
