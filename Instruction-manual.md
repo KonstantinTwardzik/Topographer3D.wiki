@@ -18,7 +18,7 @@ If you like the result you got, you can export the height-map and the albedo-map
 In the main menu u can additionally change the resolution of the Terrain: **Terrain->Detail Resolution->Resolution Size**
 and the preview height (will not affect the resulting height-map): **Terrain->Detail Resolution->Height**
 
-List of Shortcuts:
+## List of Shortcuts:
 * New file:       (Ctrl+N)
 * Quit            (Ctrl+Q)
 * Export Maps     (Ctrl+E)
