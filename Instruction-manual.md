@@ -12,3 +12,5 @@ If you like the basic shape, the noise gives you, you can do the same procedure 
 At the end just select a gradient in the Map Colors tab and **Colorize** your Terrain.
 
 If you like the result you got, you can export the height-map and the albedo-map as a PNG file through: **File->ExportMaps**
+
+![Main Menu](https://i.imgur.com/gs3QSpD.png)
