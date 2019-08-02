@@ -1,4 +1,4 @@
-# Welcome to the Topographer3D wiki!
+# Welcome to the Topographer3D wiki (DEPRECATED for latest Version)!
 
 Topographer3D is a lightweight Terrain-Generation Application. It's currently in development and not ready for proper usage. This wiki was established to provide additional information to the project and help you to start creating your own Terrains.
 
